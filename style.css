@@ -1,0 +1,558 @@
+/* RESET & GLOBAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+}
+
+body {
+    background-color: #FFFEFF;
+    color: #0D0D0D;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+section {
+    min-height: 100dvh;
+    /* scroll-snap-align: start; */
+    padding-top: 80px;
+    /* kompensasi navbar fixed */
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 4%;
+    background-color: #FFF;
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 9999;
+    border-bottom: 1.4px solid #F5F2F2;
+}
+
+.navbar .logo a {
+    font-size: 1.7rem;
+    font-family: 'coolvetica';
+    font-weight: 700;
+    color: #F2622E;
+}
+
+.navbar .logo a span {
+    color: #0D0D0D;
+}
+
+.navbar .navbar-nav {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .navbar-nav a {
+    color: #F2622E;
+    font-size: 1.2rem;
+    margin-left: 3rem;
+    font-family: 'coolvetica';
+    font-weight: 500;
+}
+
+.navbar .navbar-nav a:hover {
+    color: #ec3911;
+    text-decoration: underline;
+}
+
+.navbar .button a {
+    color: #fff;
+    background-color: #F2622E;
+    padding: 0.7rem 1.1rem;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+/* Hamburger */
+#ham-menu {
+    display: none;
+}
+
+.navbar .ham-menu button {
+    color: #F2622E;
+    font-size: 1.8rem;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    padding: 1.4rem 4%;
+}
+
+.hero .content {
+    max-width: 600px;
+}
+
+.hero .content h1 {
+    font-family: 'coolvetica';
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    line-height: 1.2;
+}
+
+.hero .content p {
+    margin-top: 1rem;
+    font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+    font-weight: 300;
+}
+
+.hero .content .cta {
+    margin-top: 1.5rem;
+    display: inline-block;
+    padding: 0.8rem 2.2rem;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #F2622E;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.hero .content .cta:hover {
+    background-color: #ec3911;
+    transform: scale(1.05);
+}
+
+.hero .image-hero {
+    display: flex;
+    justify-content: center;
+}
+
+.hero .image-hero img {
+    max-width: 420px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Jenis Jenis Section */
+
+.jenis {
+    padding: 6rem 3% 1.4rem;
+}
+
+.jenis h2,
+.tentang-kami h2 {
+    margin-bottom: 1rem;
+}
+
+.jenis .header,
+.tentang-kami .header {
+    text-align: center;
+    font-size: 1.5rem;
+    font-family: 'Coolvetica';
+}
+
+.jenis .header span,
+.tentang-kami .header span {
+    color: #F2622E;
+}
+
+.jenis .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 1.8rem;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 2.5rem;
+}
+
+.menu-card {
+    margin-top: 0;
+    display: flex;
+    background-color: #FFFEFF;
+    border: #F2622E solid 2px;
+    border-radius: 10px;
+    max-width: 30rem;
+    padding: 1rem 0.5rem;
+    box-shadow: 2px 2px 6px rgba(46, 46, 46, 0.15);
+    transition: transform 0.3s ease-in-out;
+}
+
+.jenis .row .menu-card .menu-card-img {
+    width: 40%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.jenis .row .menu-card .detail {
+    margin-top: -1.5rem;
+    padding: 1rem;
+}
+
+.jenis .row .menu-card .menu-card-nama {
+    margin-top: 0.5rem;
+    margin-bottom: 0.3rem;
+    font-size: 1.5rem;
+}
+
+.jenis .row .menu-card .menu-card-nama span {
+    color: #F2622E;
+}
+
+.jenis .row .menu-card .menu-card-info {
+    font-size: 0.6rem;
+    max-width: 20rem;
+    font-weight: 300;
+    text-align: justify;
+}
+
+.jenis .row .menu-card:hover {
+    transition: 0.3s ease-in-out;
+    transform: scale(1.05);
+    background-color: #F2622E;
+    color: #fff;
+}
+
+.jenis .row .menu-card:hover .menu-card-nama span {
+    color: #fff;
+
+}
+
+/* Tentang Kami */
+
+.tentang-kami {
+    padding: 6rem 3% 1.4rem;
+}
+
+.tentang-kami .content {
+    /* background-color: burlywood; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 65rem;
+    margin: auto;
+    margin-top: 3.2rem;
+}
+
+.tentang-kami .content .content-img {
+    flex-shrink: 0;
+    /* max-width: 100%; */
+    width: 40%;
+    
+    margin-right: 3rem;
+}
+
+.tentang-kami .content .content-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.tentang-kami .content .content-text {
+    text-align: justify;
+}
+
+.tentang-kami .content .content-text .tentang {
+    margin-bottom: 1.8rem;
+}
+
+.tentang-kami .content .content-text .tentang h2,
+.tentang-kami .content .content-text .kenapa h2 {
+    font-size: 1.8rem;
+}
+
+.tentang-kami .content .content-text .tentang p,
+.tentang-kami .content .content-text .kenapa p {
+    font-size: 0.8rem;
+    font-weight: 400;
+    margin-top: -1rem;
+}
+
+/* Contact */
+
+.contact {
+    padding: 6rem 3% 1.4rem;
+}
+
+.contact .header {
+    text-align: center;
+    font-size: 1.5rem;
+    font-family: 'Coolvetica';
+    color: #F2622E;
+}
+
+.contact .row {
+    display: flex;
+    margin-top: 4rem;
+}
+
+.contact .row .map {
+    flex: 1 1 40rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+.contact .row form {
+    flex: 1 1 40rem;
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.contact .row form .input-group {
+    display: flex;
+    align-items: center;
+    background-color: #FFF;
+    border: black solid 1px;
+    margin-top: 2rem;
+    padding-left: 1.8rem;
+    border-radius: 10px;
+}
+
+.contact .row form .input-group input {
+    font-size: 1rem;
+    padding: 0.7rem 1rem;
+    width: 94%;
+}
+
+.contact .row form .input-group .email-icon {
+    stroke: gray;
+}
+
+.contact .row form .input-group .pesan-icon {
+    margin-top: -2.5rem;
+    stroke: gray;
+}
+
+.contact .row form .input-group textarea {
+    width: 94%;
+    height: 5rem;
+    padding: 0.5rem;
+}
+
+.contact .row form .btn-submit {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 1rem 2rem;
+    background-color: #F2622E;
+    color: #eee;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.contact .row form .btn-submit:hover {
+    background-color: #ec3911;
+    transition: 0.3s ease-in-out;
+}
+
+/* Footer */
+
+footer {
+    min-height: 200px;
+    background-color: #F5F2F2;
+    text-align: center;
+}
+
+footer .sosial {
+    /* background-color: blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer .sosial a {
+    display: flex;
+    align-items: center;
+    margin: 1.5rem;
+    background-color: #F2622E;
+    color: #F5F2F2;
+    padding: 0.7rem;
+    border-radius: 100%;
+}
+
+footer .sosial a:hover {
+    background-color: #ec3911;
+}
+
+footer .link  a{
+    color:   #F2622E;
+    padding: 0.7rem 1rem;
+    font-size: 0.8rem;
+}
+
+footer .link a:hover {
+    color: #ec3911;
+}
+
+footer .credit {
+    background-color: #F2622E;
+    margin-top: 4rem;
+    font-size: 0.7rem;
+    font-weight: 300;
+}
+
+/* TABLET & MOBILE */
+
+@media (max-width: 992px) {
+
+    /* Navbar */
+    .navbar .navbar-nav,
+    .navbar .button {
+        display: none;
+    }
+
+    #ham-menu {
+        display: block;
+    }
+
+    .navbar-nav.active {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        padding: 2rem 5%;
+        gap: 1.5rem;
+        border-top: 1px solid #eee;
+    }
+
+    /* Hero */
+    .hero {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 2rem;
+    }
+
+    .hero .content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero .image-hero img {
+        max-width: 320px;
+    }
+
+    /* Scroll snap bikin rusuh di mobile */
+    /* html {
+        scroll-behavior: smooth;
+    } */
+
+    .tentang-kami .content {
+        flex-wrap: wrap;
+    }
+
+    .tentang-kami .content .content-text {
+        margin-top: 3rem;
+    }
+
+    /* Contact */
+
+    .contact .row {
+        flex-wrap: wrap;
+    }
+
+    .contact .row .map {
+        height: 30rem;
+    }
+
+    .contact .row form {
+        padding-top: 0;
+    }
+}
+
+
+/* MOBILE KECIL */
+
+@media (max-width: 576px) {
+
+    .navbar .logo a {
+        font-size: 1.6rem;
+    }
+
+    .hero {
+        padding: 0 5%;
+    }
+
+    .hero .content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero .content p {
+        font-size: 1rem;
+    }
+
+    .hero .content .cta {
+        font-size: 1rem;
+        padding: 0.8rem 2rem;
+    }
+
+    .hero .image-hero img {
+        max-width: 100%;
+    }
+
+    /* Jenis jenis Section */
+
+    .jenis h2 {
+        font-size: 2rem;
+    }
+
+    .jenis .row .menu-card {
+        flex-direction: column;
+        max-width: 19rem;
+        align-items: center;
+    }
+
+    .jenis .row .menu-card .menu-card-nama {
+        text-align: center;
+    }
+
+    /* Tentang Kami */
+
+    .tentang-kami .header h2 {
+        font-size: 2rem;
+    }
+
+    .tentang-kami .content {
+        max-width: 100%;
+    }
+
+    .tentang-kami .content .content-text .tentang h2,
+    .tentang-kami .content .content-text .kenapa h2 {
+        font-size: 1.4rem;
+    }
+
+    .tentang-kami .content .content-text .tentang p,
+    .tentang-kami .content .content-text .kenapa p {
+        font-size: 0.7rem;
+    }
+
+    .tentang-kami .content .content-img {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .tentang-kami .content .content-img img {
+        width: 70%;
+        max-width: 100%;
+    }
+}
