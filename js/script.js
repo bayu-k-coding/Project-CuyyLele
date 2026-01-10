@@ -24,10 +24,27 @@ document.getElementById("kirimPesan").addEventListener("submit", function (e) {
         "service_puaqrfm",
         "template_ldwsj6r",
         this
-    ).then( () => {
+    ).then(() => {
         alert("Pesan Terkirim")
         this.reset()
-    }).catch( () => {
+    }).catch(() => {
         alert("Gagal Mengirim Pesan Cuyy")
     })
+})
+
+// Fade In Animation
+
+document.addEventListener("DOMContentLoaded", () => {
+    const fadeElement = document.querySelectorAll('.fade-in')
+     const observer = new IntersectionObserver((masuk, obs) => {
+        masuk.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("active");
+                obs.unobserve(entry.target);
+            }
+        }, {
+            threshould: 0.1
+        })
+     })
+     fadeElement.forEach(el => observer.observe(el));  
 })

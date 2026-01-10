@@ -149,6 +149,26 @@ section {
     box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.15);
 }
 
+/* Fade In Animation */
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+.fade-in.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hero .image-hero.fade-in,
+.jenis .row.fade-in,
+.tentang-kami.fade-in {
+    transition-delay: 0.3s;
+}
+
+
 /* Jenis Jenis Section */
 
 .jenis {
@@ -197,6 +217,7 @@ section {
     width: 40%;
     height: auto;
     border-radius: 10px;
+    aspect-ratio: 1 / 1;
 }
 
 .jenis .row .menu-card .detail {
