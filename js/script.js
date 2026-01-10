@@ -1,4 +1,4 @@
-import emailjs from "https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"
+// import emailjs from "https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"
 
 const hamMenu = document.getElementById('ham-menu')
 const navMenu = document.querySelector('.navbar-nav')
