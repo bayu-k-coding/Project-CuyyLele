@@ -152,10 +152,10 @@
                 allowfullscreen="" loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade" class="map"></iframe>
             
-            <form action="">
+            <form id="kirimPesan">
                 <div class="input-group">
                     <i data-feather="mail" class="email-icon"></i>
-                    <input type="email" placeholder="Masukkan Email Anda">
+                    <input name="email" id="email" type="email" placeholder="Masukkan Email Anda">
                 </div>
                 <div class="input-group">
                     <i data-feather="message-square" class="pesan-icon"></i>
@@ -164,6 +164,7 @@
 
                 <button type="submit" class="btn-submit">Kirim Pesan</button>
             </form>
+            <!-- <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script> -->
         </div>
     </section>
 
@@ -191,7 +192,7 @@
     </script>
 
     <!-- Javascript -->
-    <script src="js/script.js"></script>
+    <script type="module" src="js/script.js"></script>
 </body>
 
 </html>
